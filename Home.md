@@ -1,4 +1,5 @@
 Welcome to the devops_2023 wiki!
+
 import pymongo
 
 myclient = pymongo.MongoClient("mongodb://localhost:27017/")
